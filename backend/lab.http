@@ -1,0 +1,36 @@
+### 
+POST http://localhost:3006/getbook  
+Content-Type: application/json 
+
+{
+    "book_name": "mahabhrat"
+}
+
+### 
+DELETE  http://localhost:3006/getbook/1 
+
+### 
+GET http://localhost:3006/getbook/
+
+### 
+GET http://localhost:3006/getbook/1
+
+
+### 
+POST http://localhost:3006/returnbook
+Content-Type: application/json  
+
+{
+    "book_name": "ramayan", 
+    "pay_amount": 300
+}
+
+###
+GET http://localhost:3006/returnbook
+
+
+
+
+
+
+

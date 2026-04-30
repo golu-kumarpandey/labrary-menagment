@@ -5,7 +5,7 @@ const {currentDate, oneHoursLetterDate} = require("../service/bookService")
 const addReturnBook = async (request,response) => {
      try{ 
         const returnBookDetails = request.body
-        console.log(returnBookDetails)
+        console.log("backend",returnBookDetails)
         await ReturnBookList.create(returnBookDetails)
         response.status(201).send("return book created successfully") 
      }catch(error){

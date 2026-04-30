@@ -1,34 +1,50 @@
-.input_container h1{
+ .input_container h1{
     color: rgb(171, 38, 38);  
     font-weight:bold;
-}
+} 
 .new_book_list{
     display:flex;  
     flex-direction: row; 
     flex-wrap: wrap; 
     gap:10px;
     padding-top: 10px;
-   
+    height: 400px; 
+    overflow-y: scroll;
+    
 }
-.new_book_content{
+
+
+.card_container{
     width: calc(20% - 20px);
     background-color: aliceblue;
     flex-grow: 1;
     padding: 10px;
     border-radius: 10px;
-}
+} 
 .new_book_content.hide{
     display:none;
 }
 
-
-
-
 .input_box{
     display: none;
-}
+} 
 
 .input_box.active{
     display: block;
-}
+} 
+/* 
+return book container */ 
+.completed_book_list{ 
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 10px;
 
+}
+.return_card{  
+    flex: 0 0 calc(25% - 7.5px);
+    background-color: rgb(70, 83, 95);  
+    padding: 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: white;
+}

@@ -21,7 +21,9 @@ POST http://localhost:3006/returnbook
 Content-Type: application/json  
 
 {
-    "book_name": "ramayan", 
+    "book_name": "likita",
+    "take_time": "2026-04-24T09:29:09.000Z",
+    "return_time": "2026-04-24T10:29:09.000Z",
     "pay_amount": 300
 }
 
